@@ -1,0 +1,47 @@
+* f7e6d92 (origin/feature/clean_history, feature/clean_history) feat: add final example
+* 87ba31c docs: describe example 4
+* 493b161 feat: add example 3
+* 57502d2 docs: describe example 2
+* 0fb4f72 feat: add example 1
+| * 292cadc (feature/rebase-edit) feat: add line 5
+| * 7b704cf feat: add line 4
+| * 542c7c2 feat: add line 3
+| * c8711c1 feat: add line 2
+| * 88cf527 feat: add line 1
+|/  
+| * abfc893 (feature/rebase-drop) feat: add line 5
+| * a9fa971 feat: add line 4
+| | * cadb60c (feature/rebase-squash) feat: add line 5
+| | * a107b18 feat: add line 4
+| | * 9ea6aab feat: add line 1
+| |/  
+|/|   
+| | * cf63d76 (feature/rebase_base) feat: add line 5
+| | * eca69d5 feat: add line 4
+| | * a003320 feat: add line 3
+| |/  
+| | * 60b3dc7 (origin/feature/rebase_experiment, feature/rebase_experiment) docs: describe line 5
+| | * f79bf5b docs: describe line 4
+| | * 27ae191 docs: describe line 3
+| |/  
+| * 3f614e4 feat: add line 2
+| * 1dfdf7f feat: add line 1
+|/  
+| * da8c90d (feature/experiment) feat: add app function
+| * c555999 Revert "fix: corrupt data"
+| * 1439822 fix: corrupt data
+| * f0a871c feat: add important data
+| | * f8562b2 (recovery-branch) feat: add file3
+| |/  
+| * f51d455 feat: add file2
+| * 7b64090 feat: add file1
+|/  
+*   9bfd438 (HEAD -> main, tag: v1.0, origin/main, origin/HEAD) Merge pull request #2 from shipazu165-dev/feature/calculator
+|\  
+| * 4e18f05 (origin/feature/calculator) feat: add calculator function
+|/  
+*   60b7d9b Merge pull request #1 from shipazu165-dev/feature/add_contributor
+|\  
+| * 1422da1 (origin/feature/add_contributor) docs: describe contribution from the copy
+|/  
+* 11cb682 docs: add contributors table

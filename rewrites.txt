@@ -1,0 +1,47 @@
+ЛР №4. История до и после переписывания
+
+## Исходные пять коммитов
+1dfdf7f feat: add line 1
+3f614e4 feat: add line 2
+a003320 feat: add line 3
+eca69d5 feat: add line 4
+cf63d76 feat: add line 5
+
+## Reword: обновлены три сообщения
+1dfdf7f feat: add line 1
+3f614e4 feat: add line 2
+27ae191 docs: describe line 3
+f79bf5b docs: describe line 4
+60b3dc7 docs: describe line 5
+
+## Squash: три коммита, содержимое совпадает с исходной веткой
+9ea6aab feat: add line 1
+a107b18 feat: add line 4
+cadb60c feat: add line 5
+
+## Drop: четыре коммита, rebase-line-3.txt отсутствует
+1dfdf7f feat: add line 1
+3f614e4 feat: add line 2
+a9fa971 feat: add line 4
+abfc893 feat: add line 5
+
+## Edit: отредактировано содержимое первого коммита
+88cf527 feat: add line 1
+c8711c1 feat: add line 2
+542c7c2 feat: add line 3
+7b704cf feat: add line 4
+292cadc feat: add line 5
+
+## Комплексное задание: первая опубликованная версия
+0fb4f72 feat: add example 1
+fd33bed feat: add example 2
+11bc7a5 feat: add example 3
+a5d0364 feat: add example 4
+a1ed319 feat: add example 5
+
+## Комплексное задание: после filter-branch и reword
+0fb4f72 feat: add example 1
+57502d2 docs: describe example 2
+493b161 feat: add example 3
+87ba31c docs: describe example 4
+f7e6d92 feat: add final example

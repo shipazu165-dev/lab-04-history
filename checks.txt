@@ -1,0 +1,14 @@
+ЛР №4. Проверки упражнений
+reset --soft: A  file3.txt
+reset --mixed: ?? file3.txt
+reset --hard: file3.txt отсутствует в рабочей папке
+revert: c555999 Revert "fix: corrupt data". Содержимое data.txt восстановлено.
+restore --staged: [ M data.txt]. После restore файл восстановлен.
+amend: da8c90d feat: add app function. Файлы: APP_NOTES.md, app.py.
+reflog: найден f8562b2bfd442a4eb7825a32b213768de9f51991. В recovery-branch доступен file3.txt.
+
+Обычный push в feature/rebase_experiment: GitHub отклонил обновление (non-fast-forward).
+force-with-lease для feature/rebase_experiment: cf63d76abb5696d9dda8140da2c64ce839ecb380 → 60b3dc790c5331cb3f391f1c8489bbb8d6d4f6f2
+filter-branch: фиктивный secret.txt удалён из истории рабочей ветки до отправки изменений.
+force-with-lease для feature/clean_history: a1ed319b3f727a8e696ccb7f0f33ce6a4b91f114 → f7e6d92a97c2a4daf2c3fa43453fb7a11663f387
+main: 9bfd43854fc3bec98da7859c8c2b54e77b8ee953. Локальная и удалённая ветки совпадают. Рабочая папка чистая.
